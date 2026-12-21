@@ -1,6 +1,6 @@
 
 # NOVARA AI - Responsive Landing Page
-**Intern ID:** cod123
+**Intern ID:** Cod123
 
 A modern and responsive AI technology landing page built using HTML, CSS and JavaScript.
 
