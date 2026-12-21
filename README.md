@@ -28,3 +28,6 @@ https://github.com/rithika12345rithika-lgtm/Responsive-Landing-Page
 - Contact form
 - Responsive mobile layout
 - Scroll animations
+---
+
+**Created by Rithika**
