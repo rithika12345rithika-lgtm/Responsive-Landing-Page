@@ -29,5 +29,11 @@ https://github.com/rithika12345rithika-lgtm/Responsive-Landing-Page
 - Responsive mobile layout
 - Scroll animations
 ---
+## 📝 Project Information
+
+**Project Name:** Responsive Landing Page  
+**Intern ID:** Cod123  
+**Developed By:** Rithika  
+**Project Domain:** Frontend Web Development
 
 **Created by Rithika**
